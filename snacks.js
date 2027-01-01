@@ -1,10 +1,7 @@
 
-// ============================================================
-// VCS - Snacks Products List (8 Products)
-// Original Product Pack Images
-// ============================================================
-
 window.PRODUCTS_SNACKS = [
+    // ORIGINAL 8 PRODUCTS - UNCHANGED
+
     {
         id: "s1",
         name: "Lay's India's Magic Masala Potato Chips",
@@ -22,7 +19,7 @@ window.PRODUCTS_SNACKS = [
         price: 20,
         mrp: 20,
         unit: "75 g",
-        image: "https://aapkabazar.co/_next/image?q=75&url=https%3A%2F%2Fimage.aapkabazar.co%2Fproduct%2F5515%2F1776141252062.webp%3Ftype%3Dpng&w=1080",
+        image: "https://tse2.mm.bing.net/th/id/OIP.yJ-jAt1K0dv3mEzL5EeuJgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
         popular: true
     },
     {
@@ -84,5 +81,108 @@ window.PRODUCTS_SNACKS = [
         unit: "1 Pack",
         image: "https://foodwalas.com/cdn/shop/files/chaalbhaja_700x700.webp?v=1753850131",
         popular: false
+    },
+
+    // NEW PRODUCTS WITH PRODUCT IMAGES
+
+    {
+        id: "s9",
+        name: "Bauli Spyroll Cake",
+        category: "Snacks",
+        price: 20,
+        mrp: 20,
+        unit: "28 g",
+        image: "https://cdn.zeptonow.com/production/ik-seo/tr:w-470,ar-1500-1500,pr-true,f-auto,q-40,dpr-2/cms/product_variant/ec6c0eb0-33cd-4157-9275-b9d62d21d839/Bauli-Spyroll-Cake.jpeg",
+        popular: true
+    },
+    {
+        id: "s10",
+        name: "Peanut Chikki",
+        category: "Snacks",
+        price: 20,
+        mrp: 20,
+        unit: "1 Pack",
+        image: "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/NI_CATALOG/IMAGES/ciw/2026/2/11/b4b65193-85da-4c45-9691-b7abc9977b56_P458HUWNOF_MN_11022026.png",
+        popular: true
+    },
+    {
+        id: "s11",
+        name: "Bisk Farm Tiffun Slice",
+        category: "Snacks",
+        price: 40,
+        mrp: 40,
+        unit: "1 Pack",
+        image: "https://globalwalkin.com/uploads/product/1659076624.jpg",
+        popular: true
+    },
+    {
+        id: "s12",
+        name: "Ziggy Donut Cake",
+        category: "Snacks",
+        price: 40,
+        mrp: 40,
+        unit: "1 Piece",
+        image: "https://ziggy.in/Content/images/prd/mobile.jpg",
+        popular: true
+    },
+    {
+        id: "s13",
+        name: "Winkies Love Bite Choco Blast",
+        category: "Snacks",
+        price: 40,
+        mrp: 40,
+        unit: "1 Pack",
+        image: "https://www.bbassets.com/media/uploads/p/xl/40357190_1-winkies-love-bite-choco-blast.jpg",
+        popular: true
+    },
+    {
+        id: "s14",
+        name: "Malkist Sugar Crackers",
+        category: "Snacks",
+        price: 40,
+        mrp: 40,
+        unit: "1 Pack",
+        image: "https://cdn.grofers.com/da/cms-assets/cms/product/716d12c9-21a8-4f38-b0d5-bf4025c91a30.jpg",
+        popular: true
+    },
+    {
+        id: "s15",
+        name: "mom's magic shines",
+        category: "Snacks",
+        price: 35,
+        mrp: 35,
+        unit: "1 Pack",
+        image: "https://m.media-amazon.com/images/S/aplus-media-library-service-media/54cd5fa3-031a-490f-b5ca-dd242ca80094.__CR0,0,300,400_PT0_SX300_V1___.jpg",
+        popular: true
+    },
+    {
+        id: "s16",
+        name: " Salted Kaju Big Pack",
+        category: "Snacks",
+        price: 120,
+        mrp: 120,
+        unit: "Big Pack",
+        image: "https://www.bbassets.com/media/uploads/p/l/20002440_3-haldirams-kaju-salted.jpg",
+        popular: true
+    },
+    {
+        id: "s17",
+        name: " Salted Kaju Small Pack",
+        category: "Snacks",
+        price: 60,
+        mrp: 60,
+        unit: "Small Pack",
+        image: "https://www.bbassets.com/media/uploads/p/l/20002440_3-haldirams-kaju-salted.jpg",
+        popular: false
+    },
+    {
+        id: "s18",
+        name: "Haldiram's Soan Papdi",
+        category: "Snacks",
+        price: 70,
+        mrp: 70,
+        unit: "1 Pack",
+        image: "https://tiimg.tistatic.com/fp/1/009/396/haldiram-elaichi-soan-papdi-492.jpg",
+        popular: true
     }
 ];
