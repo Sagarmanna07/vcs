@@ -37,7 +37,7 @@ window.PRODUCTS_CHOCOLATES = [
         price: 40,
         mrp: 40,
         unit: "42 g",
-        image: "https://images.openai.com/static-rsc-4/Y1nuVrHh8svZ0AQjr_NNW03GM2ljM_Sng1f96Qu3ICUBzJ_sYOSsICok1O011QELjbqBCg4VdDdL0M6uumYZ-NTh7A3AKPk91vf0tw29c6WPVAHmzJkWD7waR0_myskXHHR0gQCEMWZ2egg4071Kh4fm9Rg4mXjzt7uyU5PMLieus8AkipmgYoDf-9X5lkVN?purpose=fullsize",
+        image: "https://m.media-amazon.com/images/I/41p8QHPcuWL.jpg",
         popular: true
     },
     {
@@ -129,7 +129,7 @@ window.PRODUCTS_CHOCOLATES = [
     price: 100,
     mrp: 50,
     unit: "51.2 g",
-    image: "https://www.bigbasket.com/media/uploads/p/l/270561_1-cadbury-celebrations-gift-pack-assorted-chocolates.jpg",
+    image: "https://images.openai.com/static-rsc-4/Y1nuVrHh8svZ0AQjr_NNW03GM2ljM_Sng1f96Qu3ICUBzJ_sYOSsICok1O011QELjbqBCg4VdDdL0M6uumYZ-NTh7A3AKPk91vf0tw29c6WPVAHmzJkWD7waR0_myskXHHR0gQCEMWZ2egg4071Kh4fm9Rg4mXjzt7uyU5PMLieus8AkipmgYoDf-9X5lkVN?purpose=fullsize",
     popular: true
 }
 
