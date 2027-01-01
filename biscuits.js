@@ -1,6 +1,10 @@
 
 window.PRODUCTS_BISCUITS = [
 
+    // ========================================================
+    // ORIGINAL BISCUITS - KEEP ALL
+    // ========================================================
+
     // 1. PARLE-G
     {
         id: "b1",
@@ -13,7 +17,7 @@ window.PRODUCTS_BISCUITS = [
         popular: true
     },
 
-    // 2. GOOD DAY CASHEW
+    // 2. GOOD DAY
     {
         id: "b2",
         name: "Britannia Good Day",
@@ -69,7 +73,7 @@ window.PRODUCTS_BISCUITS = [
         price: 25,
         mrp: 25,
         unit: "250 g",
-        image: "https://imgs.search.brave.com/15r9OCFLx4xxMZbuKENABWjVyLjDti4jTyu8X4RfwME/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c3RhcnF1aWsuY29t/L2Nkbi9zaG9wL2Zp/bGVzL1NRMTA1NDQz/X0ZPUF80NTkzZTc5/ZC04OThmLTQ4NjIt/OWIwNi1jMzAxMWI0/MGZkOWUuanBnP3Y9/MTc3Njg0NDMzMSZ3/aWR0aD01MzM",
+        image: "https://imgs.search.brave.com/15r9OCFLx4xxMZbuKENABWjVyLjDti4jTyu8X4RfwME/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c3RhcnF1aWsuY29t/L2Nkbi9zaG9wL2Zp/bGVzL1NRMTA1NDQz/X0ZPUF80NTkzZTc5/ZC04OThmLTQ4NjItOWIwNi1jMzAxMWI0MGZkOWUuanBn",
         popular: true
     },
 
@@ -157,15 +161,19 @@ window.PRODUCTS_BISCUITS = [
         popular: false
     },
 
-    // 14. GOOD DAY PISTA BADAM
+    // ========================================================
+    // CAKES - REPLACING REMOVED PRODUCTS
+    // ========================================================
+
+    // 14. BAPUJI TOP FRUIT CAKE
     {
         id: "b14",
-        name: "Britannia Good Day Pista Badam",
+        name: "Bapuji Top Fruit Cake",
         category: "Biscuits",
-        price: 30,
-        mrp: 30,
-        unit: "100 g",
-        image: "https://farmerhut.pt/cdn/shop/files/25.jpg?v=1716120856&width=1946",
+        price: 10,
+        mrp: 10,
+        unit: "50 g",
+        image: "https://cpimg.tistatic.com/01352058/b/4/Bapuji-Top-Fruit-Cake.jpg",
         popular: true
     },
 
@@ -181,10 +189,10 @@ window.PRODUCTS_BISCUITS = [
         popular: false
     },
 
-    // 16. NICE TIME
+    // 16. HAPPY HAPPY
     {
         id: "b16",
-        name: "happy happy",
+        name: "Sunfeast Happy Happy",
         category: "Biscuits",
         price: 10,
         mrp: 10,
@@ -217,15 +225,15 @@ window.PRODUCTS_BISCUITS = [
         popular: false
     },
 
-    // 19. MOM'S MAGIC
+    // 19. BAPUJI TRIANGLE CAKE
     {
         id: "b19",
-        name: "Sunfeast Mom's Magic Rich Butter",
+        name: "Bapuji Triangle Fruit Cake",
         category: "Biscuits",
-        price: 30,
-        mrp: 30,
-        unit: "120 g",
-        image: "https://www.jainsuperbazar.in/pub/media/catalog/product/cache/4e4275a4460c398de857f28b0072ab4a/6/5/6590.jpg",
+        price: 60,
+        mrp: 60,
+        unit: "400 g",
+        image: "https://cpimg.tistatic.com/05865872/b/4/Bapuji-Triangle-Cake.jpg",
         popular: true
     },
 
@@ -251,6 +259,118 @@ window.PRODUCTS_BISCUITS = [
         unit: "55 g",
         image: "https://srnsmartshop.in/cdn/shop/files/618RjyNP2CL._SL1500.jpg?v=1707802166",
         popular: false
+    },
+
+    // ========================================================
+    // NEW POPULAR CAKES
+    // ========================================================
+
+    // 22. BAPUJI SLICE CAKE
+    {
+        id: "b22",
+        name: "Bapuji Slice Cake",
+        category: "Biscuits",
+        price: 60,
+        mrp: 60,
+        unit: "450 g",
+        image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=400&q=80",
+        popular: true
+    },
+
+    // 23. BAPUJI PINEAPPLE CAKE
+    {
+        id: "b23",
+        name: "Bapuji Pineapple Fruit Cake",
+        category: "Biscuits",
+        price: 30,
+        mrp: 30,
+        unit: "150 g",
+        image: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=400&q=80",
+        popular: false
+    },
+
+    // 24. BRITANNIA GOBBLES
+    {
+        id: "b24",
+        name: "Britannia Gobbles Fruit Cake",
+        category: "Biscuits",
+        price: 15,
+        mrp: 15,
+        unit: "45 g",
+        image: "https://images.unsplash.com/photo-1602351447937-745cb720612f?auto=format&fit=crop&w=400&q=80",
+        popular: true
+    },
+
+    // 25. PARLE HAPPY HAPPY CAKE
+    {
+        id: "b25",
+        name: "Parle Happy Happy Vanilla Cake",
+        category: "Biscuits",
+        price: 30,
+        mrp: 35,
+        unit: "100 g",
+        image: "https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=400&q=80",
+        popular: true
+    },
+
+    // 26. BAULI SPYROLL
+    {
+        id: "b26",
+        name: "Bauli Spyroll Cake",
+        category: "Biscuits",
+        price: 15,
+        mrp: 15,
+        unit: "28 g",
+        image: "https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&fit=crop&w=400&q=80",
+        popular: true
+    },
+
+    // 27. BAULI MOONFILS
+    {
+        id: "b27",
+        name: "Bauli Moonfils Chocolate Cake",
+        category: "Biscuits",
+        price: 25,
+        mrp: 25,
+        unit: "45 g",
+        image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80",
+        popular: true
+    },
+
+    // 28. SUNFEAST MIXED FRUIT CAKE
+    {
+        id: "b28",
+        name: "Sunfeast Sliced Mixed Fruit Cake",
+        category: "Biscuits",
+        price: 40,
+        mrp: 40,
+        unit: "110 g",
+        image: "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=400&q=80",
+        popular: true
+    },
+
+    // 29. WINKIES CHOCOLATE CAKE
+    {
+        id: "b29",
+        name: "Winkies Chocolate Cake Slice",
+        category: "Biscuits",
+        price: 30,
+        mrp: 30,
+        unit: "100 g",
+        image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=400&q=80",
+        popular: true
+    },
+
+    // 30. CADBURY BROWNIE
+    {
+        id: "b30",
+        name: "Cadbury Chocolate Brownie Cake",
+        category: "Biscuits",
+        price: 30,
+        mrp: 30,
+        unit: "38 g",
+        image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80",
+        popular: true
     }
 
 ];
