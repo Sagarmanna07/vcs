@@ -37,7 +37,7 @@ window.PRODUCTS_CHOCOLATES = [
         price: 40,
         mrp: 40,
         unit: "42 g",
-        image: "https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=85,w=480,h=480/app/images/products/full_screen/pro_83117.jpg",
+        image: "https://images.openai.com/static-rsc-4/Y1nuVrHh8svZ0AQjr_NNW03GM2ljM_Sng1f96Qu3ICUBzJ_sYOSsICok1O011QELjbqBCg4VdDdL0M6uumYZ-NTh7A3AKPk91vf0tw29c6WPVAHmzJkWD7waR0_myskXHHR0gQCEMWZ2egg4071Kh4fm9Rg4mXjzt7uyU5PMLieus8AkipmgYoDf-9X5lkVN?purpose=fullsize",
         popular: true
     },
     {
