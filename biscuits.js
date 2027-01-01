@@ -34,7 +34,7 @@ window.PRODUCTS_BISCUITS = [
         id: "b3",
         name: "Oreo Chocolate Sandwich",
         category: "Biscuits",
-        price: 30,
+        price: 10,
         mrp: 30,
         unit: "120 g",
         image: "https://image.cdn.shpy.in/426386/61VK7wFSYML_SL1100_-1760016776052.jpeg?format=webp",
@@ -68,13 +68,12 @@ window.PRODUCTS_BISCUITS = [
     // 6. MARIE GOLD
     {
         id: "b6",
-        name: "Britannia Marie Gold Tea Biscuit",
+        name: "Winkies Fruit Slice Cake",
         category: "Biscuits",
-        price: 25,
+        price: 10,
         mrp: 25,
         unit: "250 g",
-        image: "https://imgs.search.brave.com/15r9OCFLx4xxMZbuKENABWjVyLjDti4jTyu8X4RfwME/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c3RhcnF1aWsuY29t/L2Nkbi9zaG9wL2Zp/bGVzL1NRMTA1NDQz/X0ZPUF80NTkzZTc5/ZC04OThmLTQ4NjItOWIwNi1jMzAxMWI0MGZkOWUuanBn",
-        popular: true
+        image: "https://www.souqalbuhair.com/wp-content/uploads/2023/09/8906005618054.webp"
     },
 
     // 7. BRITANNIA 50-50
