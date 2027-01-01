@@ -1,7 +1,4 @@
-
 window.PRODUCTS_SNACKS = [
-    // ORIGINAL 8 PRODUCTS - UNCHANGED
-
     {
         id: "s1",
         name: "Lay's India's Magic Masala Potato Chips",
@@ -63,16 +60,6 @@ window.PRODUCTS_SNACKS = [
         popular: false
     },
     {
-        id: "s7",
-        name: "Too Yumm Sour Cream & Onion Veggie Stix",
-        category: "Snacks",
-        price: 65,
-        mrp: 65,
-        unit: "200 g",
-        image: "https://www.bbassets.com/media/uploads/p/l/40121956_12-too-yumm-veggie-stix-sour-cream-onion.jpg",
-        popular: false
-    },
-    {
         id: "s8",
         name: "Mukharochak Basmati Chaal Bhaja Rice Cracker Namkeen",
         category: "Snacks",
@@ -82,9 +69,6 @@ window.PRODUCTS_SNACKS = [
         image: "https://foodwalas.com/cdn/shop/files/chaalbhaja_700x700.webp?v=1753850131",
         popular: false
     },
-
-    // NEW PRODUCTS WITH PRODUCT IMAGES
-
     {
         id: "s9",
         name: "Bauli Spyroll Cake",
@@ -157,7 +141,7 @@ window.PRODUCTS_SNACKS = [
     },
     {
         id: "s16",
-        name: " Salted Kaju Big Pack",
+        name: "Salted Kaju Big Pack",
         category: "Snacks",
         price: 120,
         mrp: 120,
@@ -167,7 +151,7 @@ window.PRODUCTS_SNACKS = [
     },
     {
         id: "s17",
-        name: " Salted Kaju Small Pack",
+        name: "Salted Kaju Small Pack",
         category: "Snacks",
         price: 60,
         mrp: 60,
@@ -184,5 +168,38 @@ window.PRODUCTS_SNACKS = [
         unit: "1 Pack",
         image: "https://tiimg.tistatic.com/fp/1/009/396/haldiram-elaichi-soan-papdi-492.jpg",
         popular: true
+    },
+
+    // NEW PRODUCTS - ₹5 EACH
+
+    {
+        id: "s19",
+        name: "Bhujia Punjabi Tadka",
+        category: "Snacks",
+        price: 5,
+        mrp: 5,
+        unit: "1 Pack",
+        image: "https://www.pankaj-boutique.com/31422-large_default/indian-namkeen-punjabi-tadka.jpg",
+        popular: false
+    },
+    {
+        id: "s20",
+        name: "Green Matar Namkeen",
+        category: "Snacks",
+        price: 5,
+        mrp: 5,
+        unit: "1 Pack",
+        image: "https://img3.exportersindia.com/product_images/bc-full/2025/9/15071557/shree-jee-hara-matar-namkeen-1756711903-8302834.jpeg",
+        popular: false
+    },
+    {
+        id: "s21",
+        name: "Haldiram's Aloo Bhujia",
+        category: "Snacks",
+        price: 5,
+        mrp: 5,
+        unit: "1 Pack",
+        image: "https://www.bbassets.com/media/uploads/p/l/40102198_2-haldirams-namkeen-aloo-bhujia-del.jpg",
+        popular: false
     }
 ];
