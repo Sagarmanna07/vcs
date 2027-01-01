@@ -120,7 +120,19 @@ window.PRODUCTS_CHOCOLATES = [
         unit: "18 g",
         image: "https://candycave.ie/cdn/shop/files/nestle-munch-bars-india-18g-471284_90b09d15-8532-453e-b40f-5031afd749aa.jpg?v=1744391518",
         popular: true
-    }
+    },
+    
+{
+    id: "c5",
+    name: "Cadbury Celebrations Chocolate Gift Pack",
+    category: "Chocolates",
+    price: 100,
+    mrp: 50,
+    unit: "51.2 g",
+    image: "https://www.bigbasket.com/media/uploads/p/l/270561_1-cadbury-celebrations-gift-pack-assorted-chocolates.jpg",
+    popular: true
+}
+
 
 
 ];
