@@ -10,47 +10,7 @@ window.PRODUCTS_DRINKS = [
 
 
 
-     {
-        id: "d7",
-        name: "Amul Taaza Milk",
-        category: "Drinks",
-        price: 31,
-        mrp: 30,
-        unit: "500ml",
-        image: "https://image.cdn.shpy.in/430402/amul-taaza-toned-milky-milk-500-ml-product-images-o590000538-p590049234-0-202602161831-1775566404846.webp?format=webp&width=1200",
-        popular: true
-    },
-    {
-        id: "d8",
-        name: "Kinley Soda Water",
-        category: "Drinks",
-        price: 20,
-        mrp: 20,
-        unit: "750ml",
-        image: "https://m.media-amazon.com/images/I/41akRAbexAL.jpg",
-        popular: false
-    },
-  
-    {
-    id: "d10",
-    name: "Mishti Doi",
-    category: "Drinks",
-    price: 15,
-    mrp: 20,
-    unit: "100g",
-    image: "https://www.bbassets.com/media/uploads/p/l/40184242_4-amul-mishti-doi.jpg",
-    popular: true
-},
-{
-    id: "d11",
-    name: "Amul Masti Plain Dahi (Tok Doi)",
-    category: "Drinks",
-    price: 37,
-    mrp: 20,
-    unit: "380g",
-    image: "https://cdn.grofers.com/da/cms-assets/cms/product/2107cdc3-8d54-41fb-a7ee-89d8573b9f06.jpg",
-    popular: true
-},
+
     
 
     
