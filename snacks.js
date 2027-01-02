@@ -1,4 +1,10 @@
+
 window.PRODUCTS_SNACKS = [
+
+    // =====================================
+    // SNACKS PRODUCTS
+    // =====================================
+
     {
         id: "s1",
         name: "Lay's India's Magic Masala Potato Chips",
@@ -49,7 +55,6 @@ window.PRODUCTS_SNACKS = [
         image: "https://static.wixstatic.com/media/e1e9e8_abb5a42e53224b75ba8f00b51e3a49cc~mv2.jpg/v1/fill/w_560%2Ch_560%2Cal_c%2Clg_1%2Cq_80%2Cenc_avif%2Cquality_auto/e1e9e8_abb5a42e53224b75ba8f00b51e3a49cc~mv2.jpg",
         popular: true
     },
-   
     {
         id: "s8",
         name: "Mukharochak Basmati Chaal Bhaja Rice Cracker Namkeen",
@@ -114,7 +119,7 @@ window.PRODUCTS_SNACKS = [
         id: "s14",
         name: "Malkist Sugar Crackers",
         category: "Snacks",
-        price: 45,
+        price: 40,
         mrp: 40,
         unit: "1 Pack",
         image: "https://cdn.grofers.com/da/cms-assets/cms/product/716d12c9-21a8-4f38-b0d5-bf4025c91a30.jpg",
@@ -122,7 +127,7 @@ window.PRODUCTS_SNACKS = [
     },
     {
         id: "s15",
-        name: "mom's magic shines",
+        name: "Mom's Magic Shines",
         category: "Snacks",
         price: 34,
         mrp: 35,
@@ -161,7 +166,64 @@ window.PRODUCTS_SNACKS = [
         popular: true
     },
 
-    // NEW PRODUCTS - ₹5 EACH
+    // =====================================
+    // MAGGI PRODUCTS
+    // =====================================
+
+    {
+        id: "m1",
+        name: "Maggi 2-Minute Masala Noodles Small Pack",
+        category: "Snacks",
+        price: 7,
+        mrp: 7,
+        unit: "Small Pack",
+        image: "https://dukaan.b-cdn.net/700x700/webp/185708/5d371486-50b7-4c65-9567-e1feca0b35f8.png",
+        popular: true
+    },
+    {
+        id: "m2",
+        name: "Maggi 2-Minute Masala Noodles Regular Pack",
+        category: "Snacks",
+        price: 15,
+        mrp: 15,
+        unit: "Regular Pack",
+        image: "https://dukaan.b-cdn.net/700x700/webp/185708/5d371486-50b7-4c65-9567-e1feca0b35f8.png",
+        popular: true
+    },
+    {
+        id: "m3",
+        name: "Maggi Super Saver Pack",
+        category: "Snacks",
+        price: 58,
+        mrp: 58,
+        unit: "Super Saver Pack",
+        image: "https://login.ardvecomhub.com/File/Products/25.jpeg",
+        popular: true
+    },
+    {
+        id: "m4",
+        name: "Maggi Mega Super Saver Pack",
+        category: "Snacks",
+        price: 83,
+        mrp: 83,
+        unit: "Large Super Saver Pack",
+        image: "https://login.ardvecomhub.com/File/Products/26.jpeg",
+        popular: true
+    },
+    {
+        id: "m5",
+        name: "Maggi Chilly Chow Cuppa Noodles",
+        category: "Snacks",
+        price: 55,
+        mrp: 55,
+        unit: "1 Cup",
+        image: "https://www.shysha.in/wp-content/uploads/2023/10/maggi-cuppa-noodles-chilli-chow.jpg",
+        popular: true
+    },
+
+    // =====================================
+    // OTHER SNACKS
+    // =====================================
 
     {
         id: "s19",
@@ -194,48 +256,51 @@ window.PRODUCTS_SNACKS = [
         popular: false
     },
 
-        {
-        id: "d7",
-        name: "Amul Taaza Milk",
-        category: "Drinks",
-        price: 31,
-        mrp: 30,
-        unit: "500ml",
-        image: "https://image.cdn.shpy.in/430402/amul-taaza-toned-milky-milk-500-ml-product-images-o590000538-p590049234-0-202602161831-1775566404846.webp?format=webp&width=1200",
-        popular: true
-    },
-    {
-        id: "d8",
-        name: "Kinley Soda Water",
-        category: "Drinks",
-        price: 20,
-        mrp: 20,
-        unit: "750ml",
-        image: "https://m.media-amazon.com/images/I/41akRAbexAL.jpg",
-        popular: false
-    },
-       {
-    id: "d10",
-    name: "Mishti Doi",
-    category: "Drinks",
-    price: 15,
-    mrp: 20,
-    unit: "100g",
-    image: "https://www.bbassets.com/media/uploads/p/l/40184242_4-amul-mishti-doi.jpg",
+    // =====================================
+    // DRINKS PRODUCTS
+    // =====================================
+
+    
+{
+    id: "s22",
+    name: "Amul Taaza Milk",
+    category: "Snacks",
+    price: 31,
+    mrp: 31,
+    unit: "500 ml",
+    image: "https://image.cdn.shpy.in/430402/amul-taaza-toned-milky-milk-500-ml-product-images-o590000538-p590049234-0-202602161831-1775566404846.webp?format=webp&width=1200",
     popular: true
 },
 {
-    id: "d11",
-    name: "Amul Masti Plain Dahi (Tok Doi)",
-    category: "Drinks",
-    price: 37,
+    id: "s23",
+    name: "Kinley Soda Water",
+    category: "Snacks",
+    price: 20,
     mrp: 20,
-    unit: "380g",
-    image: "https://cdn.grofers.com/da/cms-assets/cms/product/2107cdc3-8d54-41fb-a7ee-89d8573b9f06.jpg",
+    unit: "750 ml",
+    image: "https://cdn.grofers.com/cdn-cgi/image/f%3Dauto%2Cfit%3Dscale-down%2Cq%3D85%2Cmetadata%3Dnone%2Cw%3D480%2Ch%3D480/app/images/products/full_screen/pro_122997.jpg?ts=1685984600",
+    popular: false
+},
+{
+    id: "s24",
+    name: "Mishti Doi",
+    category: "Snacks",
+    price: 15,
+    mrp: 20,
+    unit: "100 g",
+    image: "https://cdn.grofers.com/cdn-cgi/image/f%3Dauto%2Cfit%3Dscale-down%2Cq%3D70%2Cmetadata%3Dnone%2Cw%3D1080/da/cms-assets/cms/product/1b0ed95b-6f47-4e63-9bc0-0be32b78c102.png",
+    popular: true
+},
+{
+    id: "s25",
+    name: "Amul Masti Plain Dahi (Tok Doi)",
+    category: "Snacks",
+    price: 37,
+    mrp: 37,
+    unit: "380 g",
+    image: "https://cdn.grofers.com/cdn-cgi/image/f%3Dauto%2Cfit%3Dscale-down%2Cq%3D70%2Cmetadata%3Dnone%2Cw%3D1080/da/cms-assets/cms/product/ca060c47-3768-439d-9069-2ac73d73f49a.png",
     popular: true
 },
 
-  
- 
-     
+
 ];
