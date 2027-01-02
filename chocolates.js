@@ -1,4 +1,3 @@
-
 window.PRODUCTS_CHOCOLATES = [
     {
         id: "c1",
@@ -6,7 +5,7 @@ window.PRODUCTS_CHOCOLATES = [
         category: "Chocolates",
         price: 205,
         mrp: 90,
-        unit: "",
+        unit: "1 Pack",
         image: "https://tse2.mm.bing.net/th/id/OIP.GLFdfdkGBN28IpL_M6cGzgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
         popular: true
     },
@@ -16,7 +15,7 @@ window.PRODUCTS_CHOCOLATES = [
         category: "Chocolates",
         price: 205,
         mrp: 100,
-        unit: " ",
+        unit: "1 Pack",
         image: "https://cdn.grofers.com/da/cms-assets/cms/product/635422e9-711e-4069-aaed-ead1bd6243a4.jpg",
         popular: true
     },
@@ -42,7 +41,7 @@ window.PRODUCTS_CHOCOLATES = [
     },
     {
         id: "c5",
-        name: "dairy milk",
+        name: "Dairy Milk",
         category: "Chocolates",
         price: 45,
         mrp: 50,
@@ -80,9 +79,8 @@ window.PRODUCTS_CHOCOLATES = [
         image: "https://chococraving.com/wp-content/uploads/2026/01/SKU-0723_0-1755688061432-510x510.webp",
         popular: true
     },
-
     {
-        id: "c1",
+        id: "c9",
         name: "Nestle KitKat Chocolate",
         category: "Chocolates",
         price: 10,
@@ -92,7 +90,7 @@ window.PRODUCTS_CHOCOLATES = [
         popular: true
     },
     {
-        id: "c2",
+        id: "c10",
         name: "Cadbury Dairy Milk Chocolate",
         category: "Chocolates",
         price: 10,
@@ -102,7 +100,7 @@ window.PRODUCTS_CHOCOLATES = [
         popular: true
     },
     {
-        id: "c3",
+        id: "c11",
         name: "Kinder Joy Pink",
         category: "Chocolates",
         price: 50,
@@ -112,7 +110,7 @@ window.PRODUCTS_CHOCOLATES = [
         popular: true
     },
     {
-        id: "c4",
+        id: "c12",
         name: "Nestle Munch Chocolate Wafer",
         category: "Chocolates",
         price: 10,
@@ -121,18 +119,14 @@ window.PRODUCTS_CHOCOLATES = [
         image: "https://candycave.ie/cdn/shop/files/nestle-munch-bars-india-18g-471284_90b09d15-8532-453e-b40f-5031afd749aa.jpg?v=1744391518",
         popular: true
     },
-    
-{
-    id: "c5",
-    name: "Cadbury Celebrations Chocolate Gift Pack",
-    category: "Chocolates",
-    price: 105,
-    mrp: 50,
-    unit: "",
-    image: "https://images.openai.com/static-rsc-4/Y1nuVrHh8svZ0AQjr_NNW03GM2ljM_Sng1f96Qu3ICUBzJ_sYOSsICok1O011QELjbqBCg4VdDdL0M6uumYZ-NTh7A3AKPk91vf0tw29c6WPVAHmzJkWD7waR0_myskXHHR0gQCEMWZ2egg4071Kh4fm9Rg4mXjzt7uyU5PMLieus8AkipmgYoDf-9X5lkVN?purpose=fullsize",
-    popular: true
-}
-
-
-
+    {
+        id: "c13",
+        name: "Cadbury Celebrations Chocolate Gift Pack",
+        category: "Chocolates",
+        price: 105,
+        mrp: 50,
+        unit: "1 Pack",
+        image: "https://images.openai.com/static-rsc-4/Y1nuVrHh8svZ0AQjr_NNW03GM2ljM_Sng1f96Qu3ICUBzJ_sYOSsICok1O011QELjbqBCg4VdDdL0M6uumYZ-NTh7A3AKPk91vf0tw29c6WPVAHmzJkWD7waR0_myskXHHR0gQCEMWZ2egg4071Kh4fm9Rg4mXjzt7uyU5PMLieus8AkipmgYoDf-9X5lkVN?purpose=fullsize",
+        popular: true
+    }
 ];
