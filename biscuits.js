@@ -23,7 +23,7 @@ window.PRODUCTS_BISCUITS = [
         name: "Britannia Good Day",
         category: "Biscuits",
         price: 10,
-        mrp: 35,
+        mrp: ,
         unit: "100 g",
         image: "https://imgs.search.brave.com/94ubrrkFUxwgr8A7RJdeJGypoeeqU9yKqhAcm7eeupI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly81Lmlt/aW1nLmNvbS9kYXRh/NS9TRUxMRVIvRGVm/YXVsdC8yMDI2Lzcv/NjIyMjg3MTAwL1lU/L09YL0FLLzE4ODA2/Njk4OC9nb29kLWRh/eS1idXR0ZXItcGs5/MC01MDB4NTAwLnBu/Zw",
         popular: true
@@ -35,7 +35,7 @@ window.PRODUCTS_BISCUITS = [
         name: "Oreo Chocolate Sandwich",
         category: "Biscuits",
         price: 10,
-        mrp: 30,
+        mrp: 10,
         unit: "120 g",
         image: "https://image.cdn.shpy.in/426386/61VK7wFSYML_SL1100_-1760016776052.jpeg?format=webp",
         popular: true
@@ -71,7 +71,7 @@ window.PRODUCTS_BISCUITS = [
         name: "Winkies Fruit Slice Cake",
         category: "Biscuits",
         price: 9,
-        mrp: 25,
+        mrp: 10,
         unit: "250 g",
         image: "https://www.souqalbuhair.com/wp-content/uploads/2023/09/8906005618054.webp"
     },
