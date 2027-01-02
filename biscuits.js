@@ -10,7 +10,7 @@ window.PRODUCTS_BISCUITS = [
         id: "b1",
         name: "Parle-G Original",
         category: "Biscuits",
-        price: 10,
+        price: 9,
         mrp: 10,
         unit: "70 g",
         image: "https://imgs.search.brave.com/AvSPJWtErIg0Ah7k4f-k3MQMDMKDLHZH7-nrnCpflxQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTFYc0p6YUxwQkwu/anBn",
@@ -58,9 +58,9 @@ window.PRODUCTS_BISCUITS = [
         id: "b5",
         name: "Britannia Bourbon Cream",
         category: "Biscuits",
-        price: 25,
+        price: 40,
         mrp: 30,
-        unit: "120 g",
+        unit: "",
         image: "https://karthika.sg/image/catalog/products/CookiesBiscuits/400052.jpg",
         popular: true
     },
@@ -70,7 +70,7 @@ window.PRODUCTS_BISCUITS = [
         id: "b6",
         name: "Winkies Fruit Slice Cake",
         category: "Biscuits",
-        price: 10,
+        price: 9,
         mrp: 25,
         unit: "250 g",
         image: "https://www.souqalbuhair.com/wp-content/uploads/2023/09/8906005618054.webp"
@@ -81,7 +81,7 @@ window.PRODUCTS_BISCUITS = [
         id: "b7",
         name: "Britannia 50-50 Sweet & Salty",
         category: "Biscuits",
-        price: 10,
+        price: 9.50,
         mrp: 10,
         unit: "62.8 g",
         image: "https://foodbazaar.co.uk/cdn/shop/files/Britannia5050Biscuit60g_1.jpg?v=1716033660",
@@ -93,7 +93,7 @@ window.PRODUCTS_BISCUITS = [
         id: "b8",
         name: "Sunfeast Dark Fantasy Choco Fills",
         category: "Biscuits",
-        price: 40,
+        price: 38,
         mrp: 40,
         unit: "75 g",
         image: "https://services.kpnfresh.com/media/v1/products/images/ad43020c-6b34-4a3f-b5c9-92603a0c731a/sunfeast-dark-fantasy-choco-fills-cookies.webp?c_type=C1",
@@ -125,35 +125,13 @@ window.PRODUCTS_BISCUITS = [
     },
 
     // 11. KRACKJACK
-    {
-        id: "b11",
-        name: "Parle Krackjack Sweet & Salty",
-        category: "Biscuits",
-        price: 10,
-        mrp: 10,
-        unit: "75 g",
-        image: "https://images.rdclick.com/product_content/original/P003532/parle-krackjack-400-gs-1.jpg",
-        popular: false
-    },
-
-    // 12. MILK BIKIS
-    {
-        id: "b12",
-        name: "Britannia Milk Bikis",
-        category: "Biscuits",
-        price: 10,
-        mrp: 10,
-        unit: "75 g",
-        image: "https://prithvienterprises.co.in/cdn/shop/files/sliding_images_jpeg_3754b8dd_6543_4eb3_bed2_2471ece393e7jpgts1723792983_416247f9-5d0d-4951-a38d-0f19f1bf9c2e.jpg?v=1746391638",
-        popular: true
-    },
-
+   
     // 13. GOOD DAY BUTTER
     {
         id: "b13",
         name: "Britannia Good Day Butter Cookies",
         category: "Biscuits",
-        price: 20,
+        price: 39,
         mrp: 20,
         unit: "53 g",
         image: "https://image.aapkabazar.co/product/785/1673099117141.png?type=png",
