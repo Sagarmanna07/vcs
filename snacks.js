@@ -4,7 +4,7 @@ window.PRODUCTS_SNACKS = [
         name: "Lay's India's Magic Masala Potato Chips",
         category: "Snacks",
         price: 19.50,
-        mrp: 25,
+        mrp: 20,
         unit: "58 g",
         image: "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/NI_CATALOG/IMAGES/CIW/2024/8/1/a19b918c-0bad-4c0f-b751-48a8393e4bb0_673_1.png",
         popular: true
@@ -85,7 +85,7 @@ window.PRODUCTS_SNACKS = [
         name: "Bisk Farm Tiffun Slice",
         category: "Snacks",
         price: 19.50,
-        mrp: 40,
+        mrp: 20,
         unit: "1 Pack",
         image: "https://globalwalkin.com/uploads/product/1659076624.jpg",
         popular: true
@@ -95,7 +95,7 @@ window.PRODUCTS_SNACKS = [
         name: "Ziggy Donut Cake",
         category: "Snacks",
         price: 19.50,
-        mrp: 40,
+        mrp: 20,
         unit: "1 Piece",
         image: "https://ziggy.in/Content/images/prd/mobile.jpg",
         popular: true
@@ -105,7 +105,7 @@ window.PRODUCTS_SNACKS = [
         name: "Winkies Love Bite Choco Blast",
         category: "Snacks",
         price: 19,
-        mrp: 40,
+        mrp: 20,
         unit: "1 Pack",
         image: "https://www.bbassets.com/media/uploads/p/xl/40357190_1-winkies-love-bite-choco-blast.jpg",
         popular: true
