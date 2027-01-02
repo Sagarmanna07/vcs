@@ -234,5 +234,5 @@ window.PRODUCTS_SNACKS = [
     unit: "380g",
     image: "https://cdn.grofers.com/da/cms-assets/cms/product/2107cdc3-8d54-41fb-a7ee-89d8573b9f06.jpg",
     popular: true
-},
+}
 ];
