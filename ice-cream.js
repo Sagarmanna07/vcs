@@ -61,29 +61,7 @@ window.PRODUCTS_ICECREAM = [
     },
 
     // 5. DAIRY DAY BLACKCURRANT CONE
-    {
-        id: "i5",
-        name: "Dairy Day Blackcurrant Cone",
-        category: "Ice Cream",
-        price: 40,
-        mrp: 40,
-        unit: "120 ml",
-        image: "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=400&q=80",
-        popular: true
-    },
-
-    // 6. AMUL KASHMIRI KULFI
-    {
-        id: "i6",
-        name: "Amul Kashmiri Kulfi",
-        category: "Ice Cream",
-        price: 20,
-        mrp: 20,
-        unit: "60 ml",
-        image: "https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=400&q=80",
-        popular: true
-    },
-
+   
 
     // ========================================================
     // PREVIOUS PRODUCTS - KEEP SAME
