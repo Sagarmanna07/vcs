@@ -214,6 +214,27 @@ window.PRODUCTS_SNACKS = [
         image: "https://m.media-amazon.com/images/I/41akRAbexAL.jpg",
         popular: false
     },
+       {
+    id: "d10",
+    name: "Mishti Doi",
+    category: "Drinks",
+    price: 15,
+    mrp: 20,
+    unit: "100g",
+    image: "https://www.bbassets.com/media/uploads/p/l/40184242_4-amul-mishti-doi.jpg",
+    popular: true
+},
+{
+    id: "d11",
+    name: "Amul Masti Plain Dahi (Tok Doi)",
+    category: "Drinks",
+    price: 37,
+    mrp: 20,
+    unit: "380g",
+    image: "https://cdn.grofers.com/da/cms-assets/cms/product/2107cdc3-8d54-41fb-a7ee-89d8573b9f06.jpg",
+    popular: true
+},
+
   
  
      
